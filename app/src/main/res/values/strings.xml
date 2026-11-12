@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">MyApp008aSharedPref</string>
+    <string name="title_dashboard">Přehled profilu (SharedPreferences)</string>
+    <string name="title_settings">Nastavení profilu (Verze A)</string>
+    <string name="dashboard_subtitle">Aktuální stav uloženého profilu</string>
+
+    <string name="nav_dashboard">Přehled</string>
+    <string name="nav_settings">Nastavení</string>
+
+    <string name="label_player_name">Jméno hráče:</string>
+    <string name="hint_player_name">Zadejte jméno hráče</string>
+    <string name="default_player_name">Hráč 1</string>
+    <string name="label_vip_mode">VIP členství (Přepínač)</string>
+    <string name="label_sound_effects">Zvukové efekty (Přepínač)</string>
+    <string name="progress_spinning_label">Trvale točící se načítací kolečko</string>
+
+    <string name="save_mode_title">Simulace ukládání (3 s):</string>
+    <string name="mode_main_thread">🔴 Na hlavním vlákně (Thread.sleep 3s) -> UI ZAMRZNE</string>
+    <string name="mode_background_thread">🟢 Na vedlejším vlákně (Thread / Coroutine 3s) -> UI PLYNULÉ</string>
+
+    <string name="btn_save">Uložit přes SharedPreferences</string>
+    <string name="btn_refresh">Obnovit data</string>
+
+    <string name="interactive_title">Navazující úkol: Interaktivní prvek</string>
+    <string name="interactive_desc">Klikáním sbírejte mince. Při uložení na hlavním vlákně (Thread.sleep) tlačítko zamrzne. Při uložení na vedlejším vlákně tlačítko reaguje plynule i během ukládání!</string>
+    <string name="interactive_btn">Sbírat mince (+1)</string>
+    <string name="interactive_counter">Posbíráno mincí: %1$d</string>
+
+    <string name="no_data">Zatím žádná data</string>
+    <string name="vip_active">VIP Status: Aktivní</string>
+    <string name="vip_inactive">VIP Status: Neaktivní</string>
+    <string name="sound_on">Zvukové efekty: Zapnuto</string>
+    <string name="sound_off">Zvukové efekty: Vypnuto</string>
+    <string name="last_save">Poslední uložení: %1$s</string>
+    <string name="player_name_format">Jméno: %1$s</string>
+    <string name="storage_type_format">Uložiště: %1$s</string>
+
+    <string name="toast_shared_pref_frozen">Profil uložen přes SharedPreferences! (Aplikace byla 3 s zaseknutá)</string>
+    <string name="toast_shared_pref_smooth">Profil uložen přes SharedPreferences na pozadí! (UI bylo plynulé)</string>
+</resources>
